@@ -1,18 +1,55 @@
-Contacts – CRUD Application
+# 📇 Contacts – CRUD Based Application
 
-A simple and efficient contact management app built using React and Firebase.
-Supports Create, Read, Update, Delete (CRUD) operations with real-time database syncing.
+Simple and efficient contact management tool
 
-Features
-Add, edit, delete contacts
-Real-time updates from Firebase
-Firebase Authentication
-Responsive UI
+A lightweight contact management application that enables users to Create, Read, Update, and Delete (CRUD) contact information.
+The app uses Firebase for real-time database syncing and authentication, combined with a React frontend for a smooth user experience.
 
-Tech Stack
+🚀 Features
+
+ Add new contacts
+
+ Edit existing contacts
+
+ Delete contacts
+
+ View all saved contacts
+
+ Real-time database updates via Firebase
+
+ Secure login & user handling
+
+ Responsive UI using React
+
+# 🛠️ Tech Stack
+
+# Frontend
+
 React
-Firebase Database + Auth
 
-Setup
+JavaScript
+
+CSS / Tailwind (optional)
+
+# Backend / Services
+
+Firebase Authentication
+
+Firebase Realtime Database / Firestore
+
+# ⚙️ Installation
 npm install
-npm start
+
+npm run dev
+
+# 🔑 Environment Variables
+
+Create a .env file and add your Firebase config:
+
+VITE_FIREBASE_API_KEY=YOUR_KEY
+
+VITE_FIREBASE_AUTH_DOMAIN=YOUR_DOMAIN
+
+VITE_FIREBASE_DATABASE_URL=YOUR_DB_URL
+
+VITE_FIREBASE_PROJECT_ID=YOUR_ID
